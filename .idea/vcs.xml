@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/backend/third_party/defusedxml" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/backend/third_party/youtube-transcript-api" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/elearning_ai" vcs="Git" />
+  </component>
+</project>
